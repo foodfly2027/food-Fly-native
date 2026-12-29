@@ -1,0 +1,11 @@
+{
+  "appId": "com.foodfly.app",
+  "appName": "food Fly",
+  "webDir": "www",
+  "android": {
+    "allowMixedContent": true
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
